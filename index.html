@@ -217,13 +217,15 @@
                             with masked and next-event pre-training. Built training data from <strong>52B+</strong>
                             card, deposit, digital and offer events within a base of <strong>95M+</strong> customers;
                             trained on <strong>24 H100 GPUs</strong> (<strong>Ray</strong>, 3 nodes) to generate
-                            <strong>512-d customer embeddings</strong> for downstream risk modeling, fraud detection,
+                            <strong>512-d customer embeddings</strong> for downstream risk modeling, fraud detection
                             and category selection and ranking.
                         </li>
-                        <li><strong>Re-architected and developed the category selection and ranking model</strong>;
-                            evaluated <strong>8 challenger models</strong>, including <strong>SAINT</strong> and
-                            <strong>FT-Transformer</strong>, against contextual-bandit <strong>LinUCB</strong> and
-                            deployed distributed inference on <strong>Ray Serve</strong>.
+                        <li><strong>Re-architected category selection and ranking</strong>; trained and evaluated
+                            <strong>8 challengers</strong>, including <strong>SAINT</strong> and
+                            <strong>FT-Transformer</strong>, against the <strong>LinUCB</strong> baseline. Selected
+                            <strong>DLRM</strong> based on offline intersection <strong>CTR</strong> and click
+                            retention; improved <strong>CTR</strong> from <strong>0.92% to 1.36%</strong>
+                            (<strong>1.47x</strong>).
                         </li>
                         <li><strong>Migrated and deployed the Account Origination Model</strong> on
                             <strong>Databricks/MLflow</strong> for <strong>49 products</strong>, with monthly
@@ -245,7 +247,7 @@
                         </li>
                         <li>Created an <strong>AutoResearch agent</strong> for LLM-driven experiment loops and
                             co-built <strong>Casper</strong>, a multi-agent VS Code extension for Jira, Confluence and
-                            Bitbucket; both are used by ML and engineering teams across <strong>CCB Digital</strong>.
+                            Bitbucket; both used by ML and engineering teams across <strong>CCB Digital</strong>.
                         </li>
                     </ul>
                 </div>
@@ -372,7 +374,11 @@
             <div class="skills-grid">
                 <div class="skill-tag">LLMs</div>
                 <div class="skill-tag">SLMs</div>
-                <div class="skill-tag">Fine-tuning (LoRA, PEFT)</div>
+                <div class="skill-tag">SFT</div>
+                <div class="skill-tag">LoRA/QLoRA</div>
+                <div class="skill-tag">PEFT</div>
+                <div class="skill-tag">DPO</div>
+                <div class="skill-tag">GRPO</div>
                 <div class="skill-tag">Agentic RAG</div>
                 <div class="skill-tag">Context Engineering</div>
                 <div class="skill-tag">Multi-agent Systems</div>
@@ -405,6 +411,7 @@
                 <div class="skill-tag">scikit-learn</div>
                 <div class="skill-tag">LangGraph</div>
                 <div class="skill-tag">LangChain</div>
+                <div class="skill-tag">vLLM</div>
             </div>
         </div>
 
